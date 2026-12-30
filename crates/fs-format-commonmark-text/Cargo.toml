@@ -1,0 +1,21 @@
+[package]
+name = "fs-format-commonmark-text"
+description = "The CommonMark reader of the format family: a markdown text becomes the pure tree of blocks and marks the text-view block draws (bounded input, raw HTML never passed on, fs: links read by the one link reader)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-command.workspace = true
+fs-format-commonmark-links.workspace = true
+# The foreign CommonMark parser, unchanged (no fork): the default features are off, so the `html` rendering is not built; the reader never
+# renders, it only walks the events.
+pulldown-cmark = { version = "0.13", default-features = false }
+
+[lints]
+workspace = true

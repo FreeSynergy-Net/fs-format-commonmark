@@ -73,6 +73,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "fs-format-commonmark-text"
+version = "0.1.0"
+dependencies = [
+ "fs-core-command",
+ "fs-format-commonmark-links",
+ "pulldown-cmark",
+]
+
+[[package]]
 name = "fs-format-synonyms"
 version = "0.1.0"
 source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"
