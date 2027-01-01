@@ -9,14 +9,14 @@ rust-version = "1.95"
 authors = ["FreeSynergy <support@freesynergy.net>"]
 repository = "https://github.com/FreeSynergy-Net/fs-format-commonmark"
 publish = ["freesynergy"]
-version = "0.1.0"
+version = "0.1.1"
 
 [workspace.dependencies]
 fs-core-command = { version = "0.4.0", registry = "freesynergy" }
 fs-core-format = { version = "0.1.0", registry = "freesynergy" }
 fs-format-target = { version = "0.1.0", registry = "freesynergy" }
 fs-format-command-line = { version = "0.1.0", registry = "freesynergy" }
-fs-format-commonmark-links = { path = "crates/fs-format-commonmark-links", version = "0.1.0", registry = "freesynergy" }
+fs-format-commonmark-links = { path = "crates/fs-format-commonmark-links", version = "0.1.1", registry = "freesynergy" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

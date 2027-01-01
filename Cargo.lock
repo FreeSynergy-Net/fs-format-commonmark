@@ -63,7 +63,7 @@ dependencies = [
 
 [[package]]
 name = "fs-format-commonmark-links"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "fs-core-command",
  "fs-core-format",
@@ -74,7 +74,7 @@ dependencies = [
 
 [[package]]
 name = "fs-format-commonmark-text"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "fs-core-command",
  "fs-format-commonmark-links",
